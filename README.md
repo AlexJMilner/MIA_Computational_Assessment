@@ -11,12 +11,12 @@ This repository contains the scripts, sequence data, alignments, figures, and pr
 
 ## Repository structure
 
-- `scripts/` — Python analysis scripts
-- `data/` — processed benchmark and homology data
-- `sequences/` — protein FASTA sequences
-- `alignments/` — multiple-sequence alignment files
-- `blast_batches/` — BLAST batch input/output files
-- `figures/` — figures used in the analysis
+- `scripts/` : Python analysis scripts
+- `data/` : processed benchmark and homology data
+- `sequences/` : protein FASTA sequences
+- `alignments/` : multiple-sequence alignment files
+- `blast_batches/` : BLAST batch input/output files
+- `figures/` —*: figures used in the analysis
 
 ## Main results
 
